@@ -1,0 +1,7 @@
+<resources>
+    <!-- Base application theme -->
+    <style name="Base.Theme.UjianOnlineSekolah3" parent="Theme.AppCompat.Light.NoActionBar">
+    </style>
+
+    <style name="Theme.UjianOnlineSekolah3" parent="Base.Theme.UjianOnlineSekolah3" />
+</resources>

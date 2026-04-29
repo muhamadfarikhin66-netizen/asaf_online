@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_ujian"
+    android:padding="16dp">
+
+    <!-- LOGO SEKOLAH -->
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/logo_sekolah"
+        android:contentDescription="Logo Sekolah"
+        android:layout_marginTop="100dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- NAMA SEKOLAH -->
+    <TextView
+        android:id="@+id/txtNamaSekolah"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SMP NEGERI 2 PLUMBON"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/imgLogo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <!-- NAMA APLIKASI -->
+    <TextView
+        android:id="@+id/txtNamaAplikasi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ASESMEN SUMATIF AKHIR FASE"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/txtNamaSekolah"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="80dp"/>
+
+    <!-- PILIH MATA PELAJARAN -->
+    <Spinner
+        android:id="@+id/spinnerMapel"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        app:layout_constraintTop_toBottomOf="@id/txtNamaAplikasi"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"/>
+
+    <!-- PILIH KELAS -->
+    <Spinner
+        android:id="@+id/spinnerKelas"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        app:layout_constraintTop_toBottomOf="@id/spinnerMapel"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <!-- TOMBOL MULAI -->
+    <Button
+        android:id="@+id/btnMulai"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="MULAI UJIAN"
+        app:layout_constraintTop_toBottomOf="@id/spinnerKelas"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp"/>
+
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Silakan mulai ujian"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FF0000"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/btnMulai"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btnUnlock"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Aktifkan Ulang"
+        android:textColor="#FFFFFF"
+        android:background="#4CAF50"
+        android:visibility="gone"
+
+        app:layout_constraintTop_toBottomOf="@id/txtStatus"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="16dp"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
